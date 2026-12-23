@@ -1,0 +1,178 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=2.4cm,top=2cm,bottom=2.2cm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,url}
+\newtheorem{theorem}{Theorem}\newtheorem{lemma}{Lemma}\newtheorem{corollary}[lemma]{Corollary}\newtheorem{proposition}[lemma]{Proposition}
+\theoremstyle{remark}\newtheorem*{remark}{Remark}
+\newcommand{\tr}{\operatorname{tr}}\newcommand{\Hess}{\operatorname{Hess}}\newcommand{\Ric}{\operatorname{Ric}}\newcommand{\Lap}{\Delta}
+\newcommand{\pp}{\partial_\varphi}\newcommand{\Rfour}{\overline{\operatorname{Ric}}}\newcommand{\dv}{\operatorname{div}}\newcommand{\eps}{\varepsilon}
+\emergencystretch=1.5em
+\title{\vspace{-1.7cm}An area bound for horizons in static and rotating spacetimes with a positive cosmological constant}
+\author{Arhan Canli\\[2pt]\small Quantavane\\\small\texttt{arhan@quantavane.com}}
+\date{\vspace{-2mm}Preprint, version 1.0, 24 December 2026\vspace{-4mm}}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Consider an equilibrium state in four dimensions with a positive cosmological constant $\Lambda$, and suppose that the space between its horizons is compact and smooth. We show that none of the horizons is larger than the horizon of empty de Sitter space, and that at most one is larger than $4\pi/\Lambda$. This was known for static vacuum and static electrovacuum. We allow any smooth matter that obeys the null energy condition and has nonnegative energy density at the horizons, and we allow rotation with the $(t,\varphi)$ reflection symmetry. The proof applies an integral formula of Li and Xia at the horizons, where it says that all horizons together have at most one unstable direction. A known area estimate for minimal surfaces of index one then finishes the argument. The result agrees with a consequence of Bousso's N-bound for a single horizon. It says nothing about matter entropy or about the sum over several horizons. The paper has not been peer reviewed.
+\end{abstract}
+
+\section{The result}
+Units are $G=c=\hbar=1$. Consider a spacetime with $\Lambda>0$ and matter $T$ that is static, or stationary and axisymmetric with the reflection symmetry $(t,\varphi)\to(-t,-\varphi)$:
+\begin{equation}\label{metric} ds^2=-V^2dt^2+g\quad\text{or}\quad ds^2=-V^2dt^2+h_{AB}\,dx^Adx^B+\psi\,(d\varphi-w\,dt)^2 .\end{equation}
+The functions do not depend on $t$, and in the second case not on $\varphi$. Let $M$ be a slice $t=$ const between the horizons, with induced metric $g$ and unit normal $n$.
+
+\begin{theorem}\label{main} Let $M$ be compact, connected and orientable, let its boundary be a nonempty union of nondegenerate horizons, and let everything be smooth up to the boundary (Section~\ref{setting}). Suppose that $T$ obeys the null energy condition and that $T(n,n)\ge0$ on the horizons. Then
+\begin{enumerate}\itemsep0pt
+\item[(a)] every horizon is a sphere;
+\item[(b)] at most one horizon has area larger than $4\pi/\Lambda$, and that one has area at most $12\pi/\Lambda$;
+\item[(c)] if a horizon has area $12\pi/\Lambda$, then the region is the static patch of de Sitter space;
+\item[(d)] if a horizon has area larger than $4\pi/\Lambda$, then $M$ is a $3$-sphere with finitely many open balls removed.
+\end{enumerate}
+\end{theorem}
+
+\paragraph{Credits.} Most of the proof is known. (i) The integral identity \eqref{star} below is \emph{Theorem 1.1 of Li and Xia} \cite{LX}, with $V=0$ on the boundary. (ii) The area bound for a minimal surface of index one, with charge and genus, is \emph{inequality (5) of Cruz, Lima and de Sousa} \cite{CLS}; its proof uses a trick of Hersch \cite{He}. (iii) For static electrovacuum the bound $12\pi/\Lambda$ for every horizon is \emph{Remark 7.4 of de Farias} \cite{dF} (24 November 2026), who proves much more in that case. (iv) Maeda, Koike, Narita and Ishibashi \cite{MKNI} already bounded the \emph{total} area, $A_b+A_c+\sqrt{A_bA_c}\le12\pi/\Lambda$, for one black hole in an asymptotically de Sitter spacetime, under strong assumptions: the dominant energy condition, cosmic censorship, a suitable foliation and others.
+
+\paragraph{What we add,} as far as our search shows, is general matter with the null energy condition, rotation (Lemma~\ref{rot}), and a proof of the topology for such matter by finite coverings (Section~\ref{proof}). A step of the same kind, a finite covering in which one horizon has several copies, is in the proof of Theorem G of de Farias \cite{dF}, for static electrovacuum with one horizon. Apart from this we have not found these points in the literature; Section~\ref{known} says where we searched and where we did not. With \cite{LX} and \cite{CLS} at hand the static part is short. The motivation was Bousso's N-bound \cite{Bo}. The theorem bounds each horizon separately and not the entropy of the whole region (Section~\ref{nbound}).
+
+\subsection{The assumptions}\label{setting}
+\emph{Horizons.} $g$ and $V$ are smooth on $M$ including its boundary, $V>0$ inside, and on the boundary $V=0$ and $dV\ne0$. The tensor $E:=\Hess V/V$ extends smoothly to the boundary, and in the rotating case also $dw/V$. All this holds if the boundary consists of bifurcation surfaces of nondegenerate Killing horizons and the spacetime and $T$ are smooth there. (Static case: $\Hess V=V(\Ric-\Rfour)$, where $\Rfour$ is the Ricci tensor of spacetime. Rotating case: the slice continues smoothly through the bifurcation surface. Functions that are invariant under the Killing flow depend smoothly on the product of the two null coordinates and on the point of the surface. So along the slice the Taylor series of $w$ and of the metric components in the distance from the surface are even, that of $V$ is odd, and $w$ is constant on the surface.) Since $\Hess V=0$ on the boundary, each component $\Sigma_i$ is totally geodesic, and $\kappa_i=|dV|$ is constant on it. This is the surface gravity.
+
+\emph{Matter.} The Einstein equations are $\Rfour=\Lambda\bar g+8\pi(T-\frac12(\tr T)\bar g)$, where $\bar g$ is the spacetime metric. The null energy condition is $T(k,k)\ge0$ for all null $k$. It is used in the whole region; $T(n,n)\ge0$ is used on the horizons only. All smooth matter that obeys the dominant energy condition is allowed. Stars with a jump of the density at the surface are not covered as the proof is written, because $g$ is then not smooth.
+
+\subsection{What was known, and the search}\label{known}
+\emph{Vacuum.} For one horizon the bound $12\pi/\Lambda$ is due to Boucher, Gibbons and Horowitz \cite{BGH} and Shen \cite{Sh}. Chru\'sciel \cite{Ch} has a version with several horizons. Ambrozio \cite{Am} proved that at most one horizon is unstable, that all are spheres, that the slice is then simply connected, and inequalities weighted with the surface gravities; for more of these see Borghini, Mazzieri and Chru\'sciel \cite{BM1,BM2,BCM}.
+\emph{Electrovacuum.} At most one unstable horizon, spheres, and a simply connected slice if one is unstable: \cite[Theorem A]{CLS}; index one, areas, charges and topology: \cite{dF}.
+\emph{Other matter.} Colombo, Freitas, Mari and Rigoli \cite{CFMR} treat $S\ge0$ in \eqref{sub}. If $\Lap V/V=-c$ is constant, they bound the total area of the horizons with the largest surface gravity by $6\pi\chi/c$, where $\chi$ is their Euler characteristic. They also have a splitting theorem without this assumption. For perfect fluids there are estimates of the area of one horizon \cite{CDPR}.
+\emph{Stable surfaces.} The bound $4\pi/\Lambda$ is due to Hayward, Shiromizu and Nakao \cite{HSN}, for the outer trapping horizons of black and white holes in any spacetime with the dominant energy condition, without equilibrium. The step for stable horizons in Section~\ref{proof} is of the same kind. Theorem~\ref{main} says in addition that at most one horizon in equilibrium can be larger, and how large. For charge and angular momentum see \cite{Si,CRS,BK}, for bounds without stability, by a constant that measures the instability, \cite{Se}.
+\emph{General slices.} That the cosmological event horizon of an asymptotically de Sitter spacetime has area at most $12\pi/\Lambda$ was a conjecture, reported in \cite{HSN} with reference to \cite{BGH}; Theorem~\ref{main} is a statement of this kind for equilibrium. According to \cite{MKNI}, the area $12\pi/\Lambda$ was obtained as a bound in \cite{BGH} on regular time-symmetric and in \cite{SNKM} on maximal slices. The slices in Theorem~\ref{main} are maximal. We know these arguments only from quotations; to our knowledge they follow a mass along a foliation of the slice by surfaces, and assume that the foliation exists. Theorem~\ref{main} assumes no foliation, but it assumes equilibrium. Some assumption is needed: for slices that have only $R\ge2\Lambda$ and a totally geodesic boundary, rigidity as in (c) fails, by the counterexamples of Brendle, Marques and Neves \cite{BMN} to Min-Oo's conjecture. Index-one spheres and their area were studied by Marques and Neves \cite{MN}, and marginally outer trapped surfaces of index one, with charge and the dominant energy condition, by Pinheiro \cite{Pi}.
+
+\emph{The search} (23 and 24 December 2026). We read the papers \cite{dF,CLS,LX,MKNI,CFMR,Am} in the parts that concern the theorem. We searched INSPIRE (titles, and the papers that cite \cite{LX,Am,CLS,Bo} and others), all titles of October to December 2026 in the arXiv lists math.DG, gr-qc, hep-th, math-ph, math.AP and math.MG, abstracts of arXiv and Zenodo papers through DataCite, HAL, GitHub and the web. The lists of papers citing \cite{LX} and \cite{Am} are incomplete, because these two are not records of INSPIRE. We did not search Semantic Scholar, OpenAlex, zbMATH, MathSciNet, MathOverflow and OSF. Most of the other papers in the list of references are cited from abstracts or from quotations in other papers, among them \cite{BGH,Sh,Ch,SNKM,Si,CRS,BK,BM1,BM2,BCM,MN,BMN,CGM1,CGM2,Mc,LR,DGSW}.
+
+\subsection{Relation to Bousso's N-bound}\label{nbound}
+Bousso \cite{Bo} conjectured that in every universe with $\Lambda>0$ the entropy that an observer can see, matter and horizons together, is at most $3\pi/\Lambda$, the entropy of empty de Sitter space. The argument given there covers the spherically symmetric case. Theorem~\ref{main} says that \emph{each horizon separately} has an entropy (area$/4$) of at most $3\pi/\Lambda$, in equilibrium. It does not bound the entropy of the whole region: with $k$ further horizons it only gives $(3+k)\pi/\Lambda$, and matter entropy does not occur. So it agrees with one consequence of the conjecture and does not prove the conjecture. In more than four dimensions the conjecture is false \cite{BDM}. In four dimensions violations were claimed for spaces with NUT charge \cite{CGM1,CGM2}, which are not of the form considered here.
+
+States with several horizons exist: McCormick \cite{Mc} constructed static vacuum regions with any number of small black holes, LeFloch and Rozoy \cite{LR} added two black holes to the Schwarzschild--de Sitter region, and Dias, Gibbons, Santos and Way \cite{DGSW} found binaries numerically.
+
+\section{Rotation}
+Let $\Ric$ and $R$ be the Ricci tensor and the scalar curvature of $g$, and
+\begin{equation}\label{sub} S:=V\Ric-\Hess V+(\Lap V)\,g .\end{equation}
+For a static metric $\Rfour(n,n)=\Lap V/V$ and $\Rfour(X,X)=\Ric(X,X)-\Hess V(X,X)/V$. So for a unit vector $X$ tangent to $M$
+\[S(X,X)=V\,[\Rfour(n,n)+\Rfour(X,X)]=4\pi V\,[T(k_+,k_+)+T(k_-,k_-)]\ge0,\qquad k_\pm=n\pm X .\]
+This is known, see \cite{CFMR}. Also $R=2\Lambda+16\pi T(n,n)$. Rotation adds only terms with the right sign.
+
+\begin{lemma}\label{rot} For the second metric in \eqref{metric} let $K$ be the second fundamental form of $M$. Then $\tr K=0$ and $|K|^2=\psi|dw|^2/2V^2$, and for unit vectors $e\perp\pp$ and $\hat\varphi=\psi^{-1/2}\pp$
+\begin{align*} S(e,e)&=V\,[\Rfour(n,n)+\Rfour(e,e)]+\tfrac{\psi}{2V}\bigl(|dw|^2-e(w)^2\bigr),\\ S(\hat\varphi,\hat\varphi)&=V\,[\Rfour(n,n)+\Rfour(\hat\varphi,\hat\varphi)]+\tfrac\psi V|dw|^2,\end{align*}
+$S(e,\hat\varphi)=0$ and $R=2\Lambda+16\pi T(n,n)+|K|^2$.
+So $S\ge0$ under the null energy condition, and $R\ge2\Lambda+|K|^2$ where $T(n,n)\ge0$.
+\end{lemma}
+\begin{proof} The shift is $b=\partial_t-Vn=-w\,\pp$. Since nothing depends on $t$, $2VK=\mathcal L_bg=-\psi\,(dw\otimes d\varphi+d\varphi\otimes dw)$ on $M$. So the only components of $K$ are $K(e,\hat\varphi)=-\sqrt\psi\,e(w)/2V$. Write $K^2(X,X)$ for the squared length of $K(X,\cdot)$. This gives $\tr K=0$, $|K|^2$, $K^2(e,e)=\psi\,e(w)^2/4V^2$ and $K^2(\hat\varphi,\hat\varphi)=\psi|dw|^2/4V^2$. Let $e$ be extended so that it commutes with $\pp$. Then $[b,e]=e(w)\,\pp$ and $[b,\pp]=0$, hence $(\mathcal L_bK)(e,e)=-2e(w)K(\pp,e)=\psi\,e(w)^2/V$ and $(\mathcal L_bK)(\pp,\pp)=0$. The stationary Einstein equations in $3+1$ form are
+\begin{gather*}V\,\Rfour(X,X)=V\Ric(X,X)-\Hess V(X,X)-2V K^2(X,X)+(\mathcal L_bK)(X,X),\\ V\,\Rfour(n,n)=\Lap V-V|K|^2 .\end{gather*}
+Their sum is $V[\Rfour(n,n)+\Rfour(X,X)]=S(X,X)-V|K|^2-2VK^2(X,X)+(\mathcal L_bK)(X,X)$. Inserting the components gives the first two formulas. $S(e,\hat\varphi)=0$, because $g$ and $V$ are invariant under $\varphi\to-\varphi$. The formula for $R$ is the Hamiltonian constraint $R+(\tr K)^2-|K|^2=2\Lambda+16\pi T(n,n)$. Finally $\Rfour(n,n)+\Rfour(X,X)\ge0$ as before, and $|dw|\ge|e(w)|$. On the axis the claims follow by continuity.
+\end{proof}
+
+From here on only the following is used: $M$, $g$, $V$ as in Section~\ref{setting}, $S\ge0$ in $M$, and $R\ge2\Lambda$ on the boundary.
+
+\section{The identity of Li and Xia at the horizons}
+Let $\nu$ be the unit normal of the horizons that points into $M$. The second variation of the area of $\Sigma_i$ is
+\[I_i(f)=\int_{\Sigma_i}|df|^2-\Ric(\nu,\nu)f^2 .\]
+A horizon is \emph{unstable} if $I_i(f)<0$ for some $f$; its \emph{index} is the largest dimension of a space of functions on which $I_i$ is negative.
+
+\begin{lemma}[from Li, Xia {\cite[Theorem 1.1]{LX}}]\label{id} Let $f$ be a smooth function on the boundary with $\sum_i\kappa_i\int_{\Sigma_i}f=0$. Then there is a smooth function $u$ on $M$ with $\Lap u=\frac{\Lap V}Vu$ and $u=f$ on the boundary. For each such $u$, with $P:=\Hess u-uE$,
+\begin{equation}\label{star}\sum_i\kappa_iI_i(f)=\int_MV\,|P|^2+\int_MV^2\,S\bigl(d(u/V),d(u/V)\bigr).\end{equation}
+\end{lemma}
+\begin{proof} \emph{Existence.} $q=\Lap V/V=\tr E$ is smooth. The operator $\Lap-q$ with zero boundary values has the positive function $V$ in its kernel, so the kernel is spanned by $V$. The boundary value problem is solvable if and only if $\int_{\partial M}f\,\partial_\nu V=0$. This is the condition on $f$.
+
+\emph{Identity.} Theorem 1.1 of \cite{LX} is a formula for all smooth $u$ and all $V$ for which $\Hess V/V$ is continuous up to the boundary. If $V=0$ on the boundary, then $\Hess V$ and the second fundamental form vanish there as well. For our $u$ the formula then reads
+\[-\int_MV|P|^2=-\sum_i\kappa_i\int_{\Sigma_i}\bigl(|df|^2+f^2\,\tr_{\Sigma_i}E\bigr)+\int_MS(X,X),\qquad X=\nabla u-\tfrac uV\nabla V=V\,\nabla(u/V).\]
+It remains to see that $\tr_{\Sigma_i}E=-\Ric(\nu,\nu)$. Let $s$ be the distance to $\Sigma_i$ and $g=ds^2+\gamma(s)$. Then $V=\kappa_is+O(s^3)$ and $\gamma'(0)=0$. So $\Hess V=\frac12\kappa_i\,s\,\gamma''(0)+O(s^2)$ in the directions of $\Sigma_i$, and $E=\frac12\gamma''(0)=-\operatorname{Riem}(\cdot,\nu,\nu,\cdot)$ there.
+\end{proof}
+Here is a direct way to the identity. For $\tr P=0$ and $y=u/V$ one finds $\dv P=S(dy)$ and
+\begin{equation}\label{pointwise}\dv\bigl(P(V\,du-u\,dV)\bigr)=V|P|^2+V^2S(dy,dy).\end{equation}
+Integrate this over the points with distance at least $\eps$ from the boundary. For $\eps\to0$ the boundary term tends to $\sum\kappa_i\int f\,P(\nu,\nu)$, and $P(\nu,\nu)=-\tr_{\Sigma_i}P=-\Lap_{\Sigma_i}f-\Ric(\nu,\nu)f$. The two integrals inside converge, for $S\ge0$ by monotonicity. In general the last term in \eqref{pointwise} is bounded, because $E(\nu,\cdot)$ and $\Ric(\nu,\cdot)$ give $S(\nu,\cdot)=O(s^2)$.
+
+\begin{corollary}\label{one} Let $S\ge0$. (i) If $\sum_i\kappa_i\int_{\Sigma_i}f=0$, then $\sum_i\kappa_iI_i(f)\ge0$. (ii) At most one horizon is unstable. (iii) If $\Sigma$ is a horizon and $\int_\Sigma f=0$, then $I_\Sigma(f)\ge0$. So the index of $\Sigma$ is at most one.
+\end{corollary}
+\begin{proof} (i) is \eqref{star}. For (iii) extend $f$ by zero to the other horizons. (ii) Suppose that $\Sigma_1$ and $\Sigma_2$ are unstable. Let $f_1,f_2>0$ be the first eigenfunctions of the operators $-\Lap_{\Sigma_i}-\Ric(\nu,\nu)$. Put $f=c_1f_1$ on $\Sigma_1$, $f=-c_2f_2$ on $\Sigma_2$ and $f=0$ on the others, with $c_1,c_2>0$ and $\kappa_1c_1\int f_1=\kappa_2c_2\int f_2$. Then $\sum\kappa_iI_i(f)<0$, against (i).
+\end{proof}
+The corollary holds in every dimension. The next step uses that $\Sigma$ is a surface.
+
+\section{Proof of Theorem \ref{main}}\label{proof}
+Let $\Sigma$ be a horizon with area $A$ and genus $\gamma$. By the Gauss equation $2\Ric(\nu,\nu)=R-2K_\Sigma$, where $K_\Sigma$ is the Gauss curvature. So $R\ge2\Lambda$ and Gauss--Bonnet give
+\begin{equation}\label{gauss}\int_\Sigma\Ric(\nu,\nu)=\tfrac12\int_\Sigma R-4\pi(1-\gamma)\ge\Lambda A-4\pi(1-\gamma).\end{equation}
+
+\emph{Stable horizons.} $f=1$ gives $\Lambda A\le4\pi(1-\gamma)$. So $\gamma=0$ and $A\le4\pi/\Lambda$.
+
+\emph{Unstable horizons, the estimate of \cite{CLS}.} There is a conformal map $\phi=(\phi_1,\phi_2,\phi_3)$ from $\Sigma$ to the unit sphere $S^2$ of degree $d\le\lfloor(\gamma+3)/2\rfloor$, see \cite{RR}. After a M\"obius map of $S^2$ we have $\int_\Sigma\phi_j=0$ for $j=1,2,3$ \cite{He,LY}. By Corollary~\ref{one}(iii) $I_\Sigma(\phi_j)\ge0$. The sum over $j$ is $8\pi d-\int\Ric(\nu,\nu)\ge0$. With \eqref{gauss}
+\begin{equation}\label{genus}\Lambda A\le8\pi\Bigl\lfloor\frac{\gamma+3}2\Bigr\rfloor+4\pi(1-\gamma)\le16\pi,\qquad\text{and}\quad\Lambda A\le12\pi\ \text{ if }\gamma=0 .\end{equation}
+
+\emph{Topology.} Let $\Sigma$ be unstable, and let $\widetilde M\to M$ be a connected covering of finite degree $m$. The lifted metric and function satisfy all assumptions. If $f$ is the first eigenfunction on $\Sigma$, its lift shows that every horizon of $\widetilde M$ over $\Sigma$ is unstable. By Corollary~\ref{one}(ii) there is only one, and its area is $mA$.
+
+Suppose $\gamma\ge1$. The image of $H_1(\partial M;\mathbb Q)$ in $H_1(M;\mathbb Q)$ has half the dimension of $H_1(\partial M;\mathbb Q)$ \cite[Lemma 3.5]{Ha}, so $b_1(M)\ge\gamma\ge1$, and $M$ has connected cyclic coverings of every degree $m$. By \eqref{genus}, applied to $\widetilde M$, $\Lambda mA\le16\pi$ for all $m$. This is impossible. So $\gamma=0$. This proves (a) and, with Corollary~\ref{one}(ii), (b).
+
+If a horizon $\Sigma$ has area larger than $4\pi/\Lambda$, it is unstable, and it is a sphere. A sphere lifts to $m$ spheres in a covering of degree $m$, so $m=1$: $M$ has no connected covering of finite degree $m>1$. Fundamental groups of compact $3$-manifolds are residually finite (\cite{Hp} and geometrization), so $M$ is simply connected. If we glue balls to its boundary spheres, we get a closed simply connected $3$-manifold, and this is $S^3$ by Perelman's theorem \cite{Pe}. This proves (d).
+
+\emph{Equality.} Let $A=12\pi/\Lambda$. Then $\Sigma$ is unstable, $R=2\Lambda$ on $\Sigma$, and $I_\Sigma(\phi_j)=0$ for all $j$. Let $u_j$ be the function of Lemma~\ref{id} with $u_j=\phi_j$ on $\Sigma$ and $u_j=0$ on the other horizons. By \eqref{star} $P=0$ for $u_j$. So $V,u_1,u_2,u_3$ are solutions of the linear equation $\Hess u=u\,E$. They are linearly independent, since $\phi$ is onto $S^2$. A solution is determined by $u$ and $du$ at one point. So at every point $(u,du)$ takes all values in $\mathbb R^4$. The Ricci identity for $\nabla_i\nabla_j\nabla_ku$ gives, up to the sign convention,
+\[R_{ijkl}\,u^l=u_iE_{jk}-u_jE_{ik}+u\,(\nabla_iE_{jk}-\nabla_jE_{ik}).\]
+With $u=0$ and arbitrary $du$ we get $R_{ijkl}=g_{il}E_{jk}-g_{jl}E_{ik}$, and with $du=0$ that $\nabla_iE_{jk}$ is symmetric in $i,j$. The antisymmetry in $k,l$ and a trace over $i,l$ give $E=-c\,g$ with a function $c$. By the symmetry of $\nabla E$, $c$ is constant. So $g$ has constant curvature $c$, and $6c=R=2\Lambda$.
+
+Let $p$ be a point where $V$ is maximal. On unit speed geodesics from $p$ we have $V=V(p)\cos(\sqrt c\,t)$, because $\Hess V=-cVg$. So they reach the boundary at $t=\pi/2\sqrt c$ and not before. The boundary is totally geodesic, so every point of $M$ is joined to $p$ by a shortest geodesic. Hence the exponential map at $p$ is a local isometry from a round hemisphere onto $M$, which maps the boundary to the boundary, so it is a covering. The lift of $V$ has only one critical point, so its degree is one. $M$ is the hemisphere, with $V=V(p)\cos(\sqrt c\,t)$. In the static case this is the static patch. In the rotating case $S=V\Ric-\Hess V+(\Lap V)g=0$, and Lemma~\ref{rot} gives $dw=0$. So $w$ is constant, and $\varphi-wt$ in place of $\varphi$ makes the metric static. This proves (c).\hfill$\square$
+
+\section{Additions, limits, open questions}\label{open}
+\emph{Charge and rotation.} Let $T$ consist of a Maxwell field, with electric and magnetic parts $E_n,B_n$ for observers along $n$ (Gaussian units), and other matter with nonnegative energy density on the horizons. Then $R\ge2\Lambda+2|E_n|^2+2|B_n|^2+|K|^2$ there, and the same proof gives, with the charges $Q$ and $Q_m$ of the horizon,
+\[\Lambda A+\frac{16\pi^2(Q^2+Q_m^2)}A+\frac12\int_\Sigma|K|^2\ \le\ 12\pi,\]
+and $\le4\pi$ for all horizons except at most one. For static electrovacuum this is known \cite{CLS,dF}.
+
+\emph{Temperatures.} The temperatures with respect to $t$ are $\kappa_i/2\pi$. Let $f$ be constant on two horizons $\Sigma_b,\Sigma_c$ and zero on the others. Since $I_i(1)\le4\pi-\Lambda A_i$, Corollary~\ref{one}(i) gives, if $\Lambda A_c>4\pi$,
+\begin{equation}\label{temp}\frac{\kappa_b}{\kappa_c}\le\Bigl(\frac{A_c}{A_b}\Bigr)^2\,\frac{4\pi-\Lambda A_b}{\Lambda A_c-4\pi}.\end{equation}
+We have not searched for \eqref{temp} separately. For vacuum there are related inequalities in \cite{Am,BM1,BM2}.
+
+\emph{Limits.} The theorem concerns each horizon alone and not the sum, equilibrium only, and four dimensions only. If the state rotates, the $(t,\varphi)$ reflection symmetry is needed. Degenerate horizons and NUT charge are excluded. Compactness of the slice is needed. The Schwarzschild--de Sitter metric with negative mass is a vacuum solution with a single horizon, which is larger than $12\pi/\Lambda$ and can be arbitrarily large \cite{MKNI}; it has a naked singularity, and the slice is not compact. The statement on the index fails in the same way: Pinheiro \cite{Pi} shows that the cosmological horizon of the Reissner--Nordstr\"om--de Sitter metric has index at least two for some parameters. By Corollary~\ref{one} there is then no nondegenerate black hole horizon, and again the slice is not compact.
+
+\emph{The sum.} Is $A_b+A_c+\sqrt{A_bA_c}\le12\pi/\Lambda$ for one black hole in equilibrium, without the assumptions of \cite{MKNI}? Theorem~\ref{main} does not give this. For static electrovacuum de Farias \cite[Theorem C]{dF} proved that an unstable horizon is larger than all the others together; we do not have this for general matter. For Schwarzschild--de Sitter there is equality in the question above. The inequality holds, numerically, for $1793$ random black holes with mass, rotation and charge.
+
+\section*{Programs}
+The folder \texttt{programs} of the repository
+\begin{center}\url{https://github.com/arhancanli/quantavane-horizon-area-bound}\end{center}
+contains four short programs. They test \eqref{pointwise} and Lemma~\ref{rot} in exact arithmetic on random metrics; \eqref{star} with two horizons, on a slice without spherical symmetry and on spherical slices with matter; Lemma~\ref{rot} and the index of both horizons for Kerr--de Sitter black holes, in two ways; and the bounds for the known family of black holes. Each contains controls, that is, wrong statements or wrong data that it has to reject. The proofs do not depend on the programs.
+
+\section*{Statement on the use of artificial intelligence, and status}
+AI tools were used for assistance in all parts of this work: finding and writing the proof, the programs, the literature search, the internal checks and the text. The author takes responsibility for the content. The paper has not been peer reviewed, and nobody outside the project has checked it. The proofs have not been formalized in a proof assistant.
+
+\begin{thebibliography}{99}\small\setlength{\itemsep}{1pt}
+\bibitem{Am} L.~Ambrozio, On static three-manifolds with positive scalar curvature, J.\ Differential Geom.\ 107 (2017) 1--45, arXiv:1503.03803.
+\bibitem{BCM} S.~Borghini, P.~T.~Chru\'sciel, L.~Mazzieri, On the uniqueness of Schwarzschild--de Sitter spacetime, Arch.\ Ration.\ Mech.\ Anal.\ 247 (2023) 22, arXiv:1909.05941.
+\bibitem{BM1} S.~Borghini, L.~Mazzieri, On the mass of static metrics with positive cosmological constant: I, Class.\ Quant.\ Grav.\ 35 (2018) 125001, arXiv:1710.10990.
+\bibitem{BM2} S.~Borghini, L.~Mazzieri, On the mass of static metrics with positive cosmological constant: II, Commun.\ Math.\ Phys.\ 377 (2020) 2079--2158, arXiv:1711.07024.
+\bibitem{BGH} W.~Boucher, G.~W.~Gibbons, G.~T.~Horowitz, Uniqueness theorem for anti-de Sitter spacetime, Phys.\ Rev.\ D 30 (1984) 2447--2451.
+\bibitem{Bo} R.~Bousso, Positive vacuum energy and the N-bound, JHEP 11 (2000) 038, arXiv:hep-th/0010252.
+\bibitem{BDM} R.~Bousso, O.~DeWolfe, R.~C.~Myers, Unbounded entropy in spacetimes with positive cosmological constant, Found.\ Phys.\ 33 (2003) 297--321, arXiv:hep-th/0205080.
+\bibitem{BMN} S.~Brendle, F.~C.~Marques, A.~Neves, Deformations of the hemisphere that increase scalar curvature, Invent.\ Math.\ 185 (2011) 175--197, arXiv:1004.3088.
+\bibitem{BK} E.~T.~Bryden, M.~A.~Khuri, The area--angular momentum--charge inequality for black holes with positive cosmological constant, Class.\ Quant.\ Grav.\ 34 (2017) 125017, arXiv:1611.10287.
+\bibitem{Ch} P.~T.~Chru\'sciel, Remarks on rigidity of the de Sitter metric, unpublished note, \url{homepage.univie.ac.at/piotr.chrusciel/papers/deSitter/deSitter2.pdf}.
+\bibitem{CGM1} R.~Clarkson, A.~M.~Ghezelbash, R.~B.~Mann, Entropic N-bound and maximal mass conjectures violation in four-dimensional Taub--Bolt(NUT)--dS spacetimes, Nucl.\ Phys.\ B 674 (2003) 329--364, arXiv:hep-th/0307059.
+\bibitem{CGM2} R.~Clarkson, A.~M.~Ghezelbash, R.~B.~Mann, A review of the N-bound and the maximal mass conjectures using NUT-charged dS spacetimes, Int.\ J.\ Mod.\ Phys.\ A 19 (2004) 3987--4035, arXiv:hep-th/0408058.
+\bibitem{CRS} M.~E.~Gabach Clement, M.~Reiris, W.~Simon, The area--angular momentum inequality for black holes in cosmological spacetimes, Class.\ Quant.\ Grav.\ 32 (2015) 145006, arXiv:1501.07243.
+\bibitem{CFMR} G.~Colombo, A.~Freitas, L.~Mari, M.~Rigoli, Some splitting and rigidity results for sub-static spaces, J.\ Lond.\ Math.\ Soc.\ 113 (2026) e70590, arXiv:2412.05238.
+\bibitem{CDPR} J.~Costa, R.~Di\'ogenes, N.~Pinheiro, E.~Ribeiro Jr, Geometry of static perfect fluid space-time, arXiv:2306.00225.
+\bibitem{CLS} T.~Cruz, V.~Lima, A.~de Sousa, Min-max minimal surfaces, horizons and electrostatic systems, J.\ Differential Geom.\ 128 (2024) 583--637, arXiv:1912.08600.
+\bibitem{DGSW} O.~J.~C.~Dias, G.~W.~Gibbons, J.~E.~Santos, B.~Way, Static black binaries in de Sitter space, Phys.\ Rev.\ Lett.\ 131 (2023) 131401, arXiv:2303.07361.
+\bibitem{dF} R.~R.~de Farias, Area-minimizing surfaces and the rigidity of three-dimensional electrostatic systems, arXiv:2611.32478 (24 November 2026).
+\bibitem{Ha} A.~Hatcher, Notes on basic 3-manifold topology, \url{https://pi.math.cornell.edu/~hatcher/3M/3Mfds.pdf}.
+\bibitem{HSN} S.~A.~Hayward, T.~Shiromizu, K.~Nakao, A cosmological constant limits the size of black holes, Phys.\ Rev.\ D 49 (1994) 5080--5085, arXiv:gr-qc/9309004.
+\bibitem{Hp} J.~Hempel, Residual finiteness for 3-manifolds, in: Combinatorial Group Theory and Topology, Ann.\ of Math.\ Stud.\ 111, Princeton University Press, 1987, 379--396.
+\bibitem{He} J.~Hersch, Quatre propri\'et\'es isop\'erim\'etriques de membranes sph\'eriques homog\`enes, C.\ R.\ Acad.\ Sci.\ Paris 270 (1970) A1645--A1648.
+\bibitem{LR} P.~G.~LeFloch, L.~Rozoy, Schwarzschild--de Sitter space is not rigid, arXiv:2611.31019.
+\bibitem{LX} J.~Li, C.~Xia, An integral formula and its applications on sub-static manifolds, J.\ Differential Geom.\ 113 (2019) 493--518, arXiv:1603.02201.
+\bibitem{LY} P.~Li, S.-T.~Yau, A new conformal invariant and its applications to the Willmore conjecture and the first eigenvalue of compact surfaces, Invent.\ Math.\ 69 (1982) 269--291.
+\bibitem{MKNI} K.~Maeda, T.~Koike, M.~Narita, A.~Ishibashi, Upper bound for entropy in asymptotically de Sitter space-time, Phys.\ Rev.\ D 57 (1998) 3503--3508, arXiv:gr-qc/9712029.
+\bibitem{MN} F.~C.~Marques, A.~Neves, Rigidity of min-max minimal spheres in three-manifolds, Duke Math.\ J.\ 161 (2012) 2725--2752, arXiv:1105.4632.
+\bibitem{Mc} S.~McCormick, Static systems with many black holes and positive cosmological constant, arXiv:2612.13691.
+\bibitem{Pe} G.~Perelman, The entropy formula for the Ricci flow and its geometric applications, arXiv:math/0211159; Ricci flow with surgery on three-manifolds, arXiv:math/0303109; Finite extinction time for the solutions to the Ricci flow on certain three-manifolds, arXiv:math/0307245.
+\bibitem{Pi} N.~Pinheiro, The index of the cosmological horizon and the area-charge-inequality, arXiv:2508.19490.
+\bibitem{RR} M.~Ritor\'e, A.~Ros, Stable constant mean curvature tori and the isoperimetric problem in three space forms, Comment.\ Math.\ Helv.\ 67 (1992) 293--305.
+\bibitem{Se} J.~M.~M.~Senovilla, New bounds for the area of MOTS and generalized ultra-massive spacetimes, arXiv:2604.18474.
+\bibitem{Sh} Y.~Shen, A note on Fischer--Marsden's conjecture, Proc.\ Amer.\ Math.\ Soc.\ 125 (1997) 901--905.
+\bibitem{SNKM} T.~Shiromizu, K.~Nakao, H.~Kodama, K.~Maeda, Can large black holes collide in de Sitter space-time? An inflationary scenario of an inhomogeneous universe, Phys.\ Rev.\ D 47 (1993) R3099--R3102.
+\bibitem{Si} W.~Simon, Bounds on area and charge for marginally trapped surfaces with a cosmological constant, Class.\ Quant.\ Grav.\ 29 (2012) 062001, arXiv:1109.6140.
+\end{thebibliography}
+\end{document}
