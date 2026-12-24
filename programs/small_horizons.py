@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Program 10 of 10. The states of Theorem B of "Area bounds for horizons in static and rotating spacetimes with a positive cosmological constant",
+"""Program 10 of 11. The states of Theorem B of "Area bounds for horizons in static and rotating spacetimes with a positive cosmological constant",
 Section 11.4: N black holes of almost maximal size 4 pi/Lambda in a large round sphere with constant lapse. Lambda = 3. Floating point.
 For each r_b: the piece on a grid, the smoothing layer as an ordinary differential equation with the two parameters s_1 and alpha found by bisection,
 the signs of S and of Lap V + 3V, and a number of balls for which there is certainly room. Usage: python3 small_horizons.py   Needs numpy."""

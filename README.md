@@ -1,20 +1,27 @@
 # Area bounds for horizons in static and rotating spacetimes with a positive cosmological constant
 
-**Arhan Canli** (Quantavane). Preprint, version 3.0, 24 December 2026: [`paper/main.pdf`](paper/main.pdf). Not peer reviewed.
+**Arhan Canli** (Quantavane). Preprint, version 3.1, 24 December 2026: [`paper/main.pdf`](paper/main.pdf). Not peer reviewed.
 
 A positive cosmological constant Λ limits the size of horizons. Empty de Sitter space has one horizon, with area 12π/Λ. The paper bounds the area of each horizon and the total area of all horizons of a four-dimensional equilibrium state, if the space between the horizons is compact and smooth.
 
 ## Results
 The state is static, or stationary, axisymmetric and symmetric under (t,φ) → (−t,−φ), with Λ > 0 and smooth matter that obeys the null energy condition. The slice between the horizons is compact, orientable and smooth. The horizons are nondegenerate, and the energy density T(n,n) is not negative on them.
 
-**Theorem A (the total area, new in 3.0).** Let there be at least two horizons.
+**Theorem A (the total area, 3.0).** Let there be at least two horizons.
 - (a) If one of them is larger than 4π/Λ, the total area of all horizons is less than 12π/Λ, for every number and every shape of black holes.
 - (b) The same holds if one horizon is unstable, and if there are at most three horizons.
 - (c) In static vacuum it holds for up to six horizons, and for N horizons the total area is less than (4π/Λ)(1 + (3/2)√N).
 
 The constant 12π/Λ is the best one. It replaces 12.42π/Λ of version 2, and a condition on the pressures is no longer needed. For static electrovacuum part (a) follows in about a page from the rigidity theorems of R. R. de Farias, see the credits.
 
-**Theorem B (four or more small horizons, new in 3.0).** For every N there are smooth static states with N horizons, all almost as large as 4π/Λ. So their total area is as close to 4πN/Λ as we like. The energy density is negative between the horizons; the null energy condition holds. For three such horizons A_b + A_c + √(A_b A_c) ≤ 12π/Λ is false.
+**Theorem B (four or more small horizons, 3.0).** For every N there are smooth static states with N horizons, all almost as large as 4π/Λ. So their total area is as close to 4πN/Λ as we like. The energy density is negative between the horizons; the null energy condition holds. For three such horizons A_b + A_c + √(A_b A_c) ≤ 12π/Λ is false.
+
+**Theorem C (any number of horizons, nonnegative density, 3.1).** Let there be at least two horizons, and let the energy density be nonnegative everywhere, not only on the horizons. Then the total area of all horizons is less than 24π/Λ, for every number of horizons.
+- It says something only for seven or more horizons. For N ≤ 6 it follows from Theorem A, and there the bounds are better: 12π/Λ if one horizon is unstable or N ≤ 3, and 4πN/Λ for N = 4, 5, 6. In static vacuum Theorem A(c) is better up to N = 11.
+- The proof uses the min-max theorem of D. Ketover, Y. Liokumovich and A. Song, a preprint, with a bound for the genus that stands in its proof and not in its statement. Without the bound for the genus the same proof gives 32π/Λ, which says something for N ≥ 9 (static vacuum: N ≥ 22).
+- States with seven or more horizons that satisfy the assumptions exist, also with all horizons stable (Section 12.3 of the paper). In those that we know the total area is less than 12π/Λ. We do not claim that 24 is the best constant.
+
+**Proposition 12 (static vacuum, two horizons, 3.1).** The difference A_b + A_c + √(A_b A_c) − 12π/Λ is, up to a positive factor if A_b < A_c, an integral over the space between the horizons. So the open inequality below is a statement on the sign of this integral. This is a reformulation and not a proof.
 
 **Theorem 1 (each horizon).** Every horizon is a sphere. At most one has area larger than 4π/Λ, and that one has area at most 12π/Λ. The value 12π/Λ occurs only for the static patch of de Sitter space. If a horizon is larger than 4π/Λ, the slice is a 3-sphere with finitely many open balls removed.
 
@@ -36,6 +43,13 @@ Now let one horizon have area A_c > 4π/Λ, and let A_b be the total area of all
 - The value 12π/Λ: R. Bousso ([arXiv:hep-th/0010252](https://arxiv.org/abs/hep-th/0010252)) derives it from the generalized second law; Maeda, Koike, Narita and Ishibashi ([arXiv:gr-qc/9712029](https://arxiv.org/abs/gr-qc/9712029)) proved it for one black hole and event horizons under strong assumptions.
 - The disc argument is a known method for stable surfaces, see P. Bérard and P. Castillon ([arXiv:1111.5928](https://arxiv.org/abs/1111.5928)). The second proof uses a trick of J. Hersch.
 - What we add, as far as our search shows: the other horizons are counted on one side of the curve, which gives a bound for the total area; matter with the null energy condition; rotation; and the states of Theorem B. We have not found the bound for the total area written down anywhere without symmetry or strong assumptions. The search has gaps, see Section 1.4 of the paper.
+
+**Any number of horizons (Theorem C, version 3.1).**
+- The minimal sphere of index one in the proof is found by the min-max theorem of D. Ketover, Y. Liokumovich and A. Song ([arXiv:1911.07161](https://arxiv.org/abs/1911.07161), Theorem 6.2). Y. Liokumovich and D. Maximo ([arXiv:2012.12478](https://arxiv.org/abs/2012.12478), Theorems 2.1(c) and 2.7) use it in the same way, for a sphere without balls whose boundary consists of stable minimal spheres, and have the area bound for this sphere, after F. C. Marques and A. Neves ([arXiv:1105.4632](https://arxiv.org/abs/1105.4632)).
+- For static electrovacuum the topological step is in the proof of Theorem C(v) of de Farias.
+- That the area of a minimal surface does not grow if it moves with the lapse as speed is known for short times (Ambrozio, Proposition 14; Cruz, Lima and de Sousa, Proposition 7). For surfaces of least area in a homology class de Farias (Theorem C(iii)) compares the area with the horizons on the smaller side. S. Brendle ([arXiv:1105.4273](https://arxiv.org/abs/1105.4273)) uses the same metric and a similar monotone quotient for surfaces of constant mean curvature. Under the null energy condition this metric is used by Borghini and Fogagnolo ([arXiv:2307.14618](https://arxiv.org/abs/2307.14618)) and by G. Colombo, A. Freitas, L. Mari and M. Rigoli ([arXiv:2412.05238](https://arxiv.org/abs/2412.05238)). To bound the area of fronts by the area of the surface where they start is the method of E. Heintze and H. Karcher (1978).
+- What we add, as far as our search shows: every closed minimal surface between the horizons has at least half of the total area of all horizons (Lemma 11), and the combination of these steps to a bound for the total area.
+- The identity of Proposition 12 is of the type of Pohozaev and R. Schoen; with another vector field it gives the identity behind Theorem C of Ambrozio.
 
 **The sum of the areas (version 2).**
 - For static vacuum, S. Borghini and L. Mazzieri ([arXiv:1711.07024](https://arxiv.org/abs/1711.07024)) have sharper bounds for single horizons, and with P. T. Chruściel ([arXiv:1909.05941](https://arxiv.org/abs/1909.05941)) their results give Theorem 4(b). Versions 1.0 and 1.1 overlooked this.
@@ -64,10 +78,12 @@ What the paper adds to Theorem 1, as far as our search shows, is general matter 
 
 **The pass.** Let v be the integral of the lapse over the region around the black holes in which the lapse is below a level. The flux of the gradient of the lapse through the boundary of this region is at most 4π times the Komar mass, and the area of the boundary is at least A(v). So the lapse can rise from zero to the pass only if the mass is large enough.
 
+**Any number of horizons.** Let a minimal surface between the horizons move to both sides, with the lapse as speed. The null energy condition says that its area does not grow. The fronts end at the horizons and cover all of them. So the horizons together have at most twice the area of the minimal surface. If all horizons are stable, a min-max theorem gives a minimal sphere between them with only one unstable direction, and if the energy density is nonnegative, its area is at most 12π/Λ.
+
 ## What it does not say
-- It does not prove A_b + A_c + √(A_b A_c) ≤ 12π/Λ without symmetry for one large horizon, except for the cases in Theorem 4(b) and Corollary 8.
+- It does not prove A_b + A_c + √(A_b A_c) ≤ 12π/Λ without symmetry for one large horizon, except for the cases in Theorem 4(b) and Corollary 8. Equilibrium has to be used for such a proof: for initial data at a moment of time symmetry the inequality can fail, also if there is no further minimal surface between the two horizons, see [quantavane-horizon-area-counterexample](https://github.com/arhancanli/quantavane-horizon-area-counterexample).
 - For several small black holes near the centre of the static patch, the condition for the stronger inequality in Corollary 8 fails.
-- If all horizons are stable and there are four or more (vacuum: seven or more), the bound 12π/Λ is not proved, and by Theorem B it is false for the matter allowed here. What is true if the energy density is nonnegative everywhere, we do not know.
+- If all horizons are stable and there are four or more (vacuum: seven or more), the bound 12π/Λ is not proved, and by Theorem B it is false for the matter allowed here. If the energy density is nonnegative everywhere, the bound is 24π/Λ (Theorem C). We do not know whether it can be replaced by 12π/Λ in this case.
 - It says nothing about the entropy of matter. Bousso's N-bound ([arXiv:hep-th/0010252](https://arxiv.org/abs/hep-th/0010252)) concerns the total entropy that an observer can see. It was the motivation. The same paper derives from the generalized second law (D-bound, eq. (4.5)) that a system in asymptotically de Sitter space, black holes included, and the cosmological horizon together have at most the entropy of empty de Sitter space. The proofs here do not use the second law. Theorem A says that the horizons alone obey the value of the N-bound, if one of them is unstable. The theorems agree with consequences of the conjecture and do not prove it. In the states of Theorem B the horizons exceed this value; the matter there has negative energy density, so we do not regard them as counterexamples to the conjecture.
 - Equilibrium only, and four dimensions only. Rotating states need the (t,φ) reflection symmetry. Degenerate horizons and NUT charge are excluded, and the slice has to be compact and smooth. Compactness is necessary: Schwarzschild-de Sitter space with negative mass has a larger horizon, and a naked singularity.
 - Matter with jumps, such as the surface of a star with a jump of the density, is not covered as the proof is written.
@@ -83,12 +99,14 @@ Details are in `programs/README.txt`. Python 3.9 or newer with numpy; the second
 | `matter_spheres.py` | the integrated identity on spherical slices with matter |
 | `total_area.py` | Theorem A and the inequalities behind it on black holes with mass, charge and rotation, on spherical states with walls, and on black holes held by a cosmic string, where the large horizon is not round; the disc estimate on random surfaces; the numbers in the proofs, exactly |
 | `small_horizons.py` | the states of Theorem B: the pieces, the smoothing layer, and the number of pieces for which there is room |
+| `any_number.py` | the identity behind Proposition 12, exactly, on Schwarzschild-de Sitter metrics, with charged black holes as a control; the smoothing layer of the states with many horizons and nonnegative density; the numbers of horizons from which on Theorem C says something |
 | `sum_of_areas.py` | the inequalities behind Theorems 2 and 3 on random Kerr-de Sitter and Reissner-Nordström-de Sitter black holes |
 | `second_variation.py` | the step that makes the profile concave, on random metrics, from areas and volumes |
 | `spherical_states.py` | the identity behind Theorem 5, and the theorem on random states with negative density between the horizons |
 | `lapse_pass.py` | Proposition 7 and Corollary 8 on black holes with mass, charge and rotation, and on black holes that a cosmic string holds away from the centre |
 
 ## Versions
+- 3.1 (24 December 2026): a bound for every number of horizons if the energy density is nonnegative everywhere (Theorem C), an identity for static vacuum with two horizons (Proposition 12), Section 12, one program, references. Open question (3) of version 3.0 is answered in part, and the sentence after Theorem B now says that the density is asked to be nonnegative there only on the horizons. The theorems, proofs and numbers of 3.0 are unchanged.
 - 3.0 (24 December 2026): the sharp bound for the total area (Theorem A), states with four or more small horizons (Theorem B), Section 11, two programs, two references, and credits for surfaces with a fixed boundary curve on a horizon. The theorems and proofs of 2.1 keep their numbers and are unchanged; the number 12.42 and Corollary 8(a) are superseded.
 - 2.1 (24 December 2026): Section 10 (the pass of the lapse, Proposition 7 and Corollary 8), one program, three references. The theorems, proofs and numbers of 2.0 are unchanged.
 - 2.0 (24 December 2026): the sum of the areas (Theorems 2 to 5, three new programs), and credits that were missing. Theorem 1, its proof and its number are unchanged.

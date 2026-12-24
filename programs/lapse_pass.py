@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Program 8 of 10. Tests of inequality (S7) and Corollary 8 of "Area bounds for horizons in static and rotating spacetimes with a positive
+"""Program 8 of 11. Tests of inequality (S7) and Corollary 8 of "Area bounds for horizons in static and rotating spacetimes with a positive
 cosmological constant", Section 10. Lambda = 3, floating point. Usage: python3 lapse_pass.py
 Families: Schwarzschild- and Reissner-Nordstrom-de Sitter; Kerr-de Sitter; the de Sitter C-metric, that is, one black hole, neutral or
 charged, that is held away from the centre by a string of positive tension on the axis. There the pass is much lower than max V.

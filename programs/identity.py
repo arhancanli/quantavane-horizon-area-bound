@@ -1,4 +1,4 @@
-"""Program 1 of 10. The integral identity (3) of the paper and Lemma 1 (rotation), computed with truncated power series ("jets").
+"""Program 1 of 11. The integral identity (3) of the paper and Lemma 1 (rotation), computed with truncated power series ("jets").
 Parts A and B: exact rational arithmetic on random metrics. Part C: floating point, integrals over a slice without symmetry
 in the polar angle and with two horizons. Needs numpy."""
 import itertools, random, sys

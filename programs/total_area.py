@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Program 9 of 10. Tests of Theorem A, Lemma 9, (T2), (T4) and Proposition 10 of "Area bounds for horizons in static and rotating spacetimes with
+"""Program 9 of 11. Tests of Theorem A, Lemma 9, (T2), (T4) and Proposition 10 of "Area bounds for horizons in static and rotating spacetimes with
 a positive cosmological constant", Section 11. Lambda = 3. Floating point, except part E, which is exact. Usage: python3 total_area.py
 States: Schwarzschild- and Reissner-Nordstrom-de Sitter; spherical states with walls and with density of any sign in between; Kerr-de Sitter;
 de Sitter C-metrics (a black hole that a string of positive tension holds away from the centre; the string is singular, so these are limits of

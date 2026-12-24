@@ -1,5 +1,5 @@
 Programs for "Area bounds for horizons in static and rotating spacetimes with a positive cosmological constant"
-(Arhan Canli, Quantavane), version 3.0
+(Arhan Canli, Quantavane), version 3.1
 https://github.com/arhancanli/quantavane-horizon-area-bound
 
 Python 3.9 or newer with numpy; kerr_de_sitter.py also needs mpmath (python3 -m pip install numpy mpmath). Run them inside this folder.
@@ -26,7 +26,7 @@ Theorem 1 (unchanged since version 1.0)
    Identity (3) on four spherical slices with a black hole horizon, a cosmological horizon and matter, by a Chebyshev method.
    Control: no term with S.
 
-The sum of the areas (new in version 2.0)
+The sum of the areas (added in version 2.0)
 
 5. python3 sum_of_areas.py
    The inequalities (S1), (S2) and (S5) on random Kerr-de Sitter and Reissner-Nordstrom-de Sitter black holes; equality for
@@ -40,7 +40,7 @@ The sum of the areas (new in version 2.0)
    Identity (S6) for arbitrary functions, and Theorem 5 on random spherical states with walls and with negative density between the
    horizons. Controls: the identity without its last term; walls that violate the null energy condition.
 
-The pass of the lapse (new in version 2.1)
+The pass of the lapse (added in version 2.1)
 
 8. python3 lapse_pass.py
    Inequality (S7) and Corollary 8 of Section 10 for Schwarzschild-, Reissner-Nordstrom- and Kerr-de Sitter black holes, and for the
@@ -52,7 +52,7 @@ The pass of the lapse (new in version 2.1)
 Programs 1, 2 and 4 share no code, and programs 5 to 8 share no code with each other or with programs 1 to 4. Programs 2 to 8 and
 part C of program 1 use floating point arithmetic, and so do programs 9 (except part E) and 10. They are tests and not proofs.
 
-The total area (new in version 3.0, Section 11)
+The total area (added in version 3.0, Section 11)
 
 9. python3 total_area.py
    Theorem A(a), Lemma 9, (T2) and Proposition 10 on Schwarzschild-, Reissner-Nordstrom- and Kerr-de Sitter black holes, on spherical
@@ -66,3 +66,14 @@ The total area (new in version 3.0, Section 11)
    The states of Theorem B: the piece with one black hole, the smoothing layer as a differential equation with its two parameters, the
    signs of S and of Lap V + 3 V, and the room for the pieces in the round sphere. Controls: a wrong formula in the layer; a radius that
    is too large.
+
+Any number of horizons, and the identity in vacuum (added in version 3.1, Section 12)
+
+11. python3 any_number.py      (standard library only)
+   The identity (U1) on Schwarzschild-de Sitter metrics with rational radii, for random polynomials w, in exact arithmetic; with the
+   boundary values of (U2) both sides are exactly 0. The algebra from (U1) to (U2). Floating point: the smoothing layer of the states in
+   Section 12.3, with the signs of R - 6, S and Lap V + 3 V divided by the step function, the room for the pieces, and the total area.
+   The numbers of horizons from which on 24 pi/Lambda and 32 pi/Lambda are better than the older bounds.
+   Controls: the wrong sign of w at the black hole; Hess w in place of P; charged black holes, for which the identity fails and holds
+   again with the term that contains the derivative of the scalar curvature; a layer in which only the lapse is changed.
+   Theorem C itself is not tested: the program does not look for minimal surfaces.
