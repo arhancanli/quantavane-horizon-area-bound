@@ -1,4 +1,4 @@
-"""Program 5 of 10. The inequalities (S1), (S2) and (S5) for the sum of the areas on Kerr-de Sitter and Reissner-Nordstrom-de Sitter
+"""Program 5 of 11. The inequalities (S1), (S2) and (S5) for the sum of the areas on Kerr-de Sitter and Reissner-Nordstrom-de Sitter
 black holes with a horizon larger than 4 pi/Lambda. Lambda = 3. Floating point. Needs numpy. Shares no code with programs 1 to 4."""
 import sys
 import numpy as np

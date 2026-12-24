@@ -41,3 +41,5 @@ jobs:
         run: ./run_and_check.sh python3 total_area.py
       - name: The states with many small horizons, with controls
         run: ./run_and_check.sh python3 small_horizons.py
+      - name: The identity in vacuum and the states with nonnegative density, with controls
+        run: ./run_and_check.sh python3 any_number.py

@@ -1,4 +1,4 @@
-"""Program 7 of 10. Theorem 5. Part A: the identity (S6) for arbitrary functions V(s), N(s), by Chebyshev series; the two components of S are
+"""Program 7 of 11. Theorem 5. Part A: the identity (S6) for arbitrary functions V(s), N(s), by Chebyshev series; the two components of S are
 also computed from the curvature of the metric. Part B: spherical states made of vacuum layers and thin walls that obey the null energy
 condition, with density >= 0 only on the larger horizon (Lambda = 1). Floating point. Needs numpy."""
 import sys
