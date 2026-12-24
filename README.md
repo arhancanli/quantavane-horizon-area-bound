@@ -1,6 +1,6 @@
 # Area bounds for horizons in static and rotating spacetimes with a positive cosmological constant
 
-**Arhan Canli** (Quantavane). Preprint, version 3.1.1, 24 December 2026: [`paper/main.pdf`](paper/main.pdf). Not peer reviewed.
+**Arhan Canli** (Quantavane). Preprint, version 3.1.2, 24 December 2026: [`paper/main.pdf`](paper/main.pdf). Not peer reviewed.
 
 A positive cosmological constant Λ limits the size of horizons. Empty de Sitter space has one horizon, with area 12π/Λ. The paper bounds the area of each horizon and the total area of all horizons of a four-dimensional equilibrium state, if the space between the horizons is compact and smooth.
 
@@ -106,6 +106,7 @@ Details are in `programs/README.txt`. Python 3.9 or newer with numpy; the second
 | `lapse_pass.py` | Proposition 7 and Corollary 8 on black holes with mass, charge and rotation, and on black holes that a cosmic string holds away from the centre |
 
 ## Versions
+- 3.1.2 (24 December 2026): credit to G. W. Gibbons ([arXiv:hep-th/9809167](https://arxiv.org/abs/hep-th/9809167), (41) to (44)) for the sharper inequality on time symmetric slices, if an inverse mean curvature flow exists, and for the bound for a surface of index one; overlooked before.
 - 3.1.1 (24 December 2026): pointer to [quantavane-horizon-area-law-matter](https://github.com/arhancanli/quantavane-horizon-area-law-matter) in open question (1). No result has changed.
 - 3.1 (24 December 2026): a bound for every number of horizons if the energy density is nonnegative everywhere (Theorem C), an identity for static vacuum with two horizons (Proposition 12), Section 12, one program, references. Open question (3) of version 3.0 is answered in part, and the sentence after Theorem B now says that the density is asked to be nonnegative there only on the horizons. The theorems, proofs and numbers of 3.0 are unchanged.
 - 3.0 (24 December 2026): the sharp bound for the total area (Theorem A), states with four or more small horizons (Theorem B), Section 11, two programs, two references, and credits for surfaces with a fixed boundary curve on a horizon. The theorems and proofs of 2.1 keep their numbers and are unchanged; the number 12.42 and Corollary 8(a) are superseded.
