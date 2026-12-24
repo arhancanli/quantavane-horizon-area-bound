@@ -1,4 +1,4 @@
-"""Program 3 of 8. The bounds of the paper on the known family of black holes with mass, rotation, charge and Lambda, 6000 random
+"""Program 3 of 10. The bounds of the paper on the known family of black holes with mass, rotation, charge and Lambda, 6000 random
 parameters, and the stability operator on Kerr-de Sitter horizons in closed form (a second route to the numbers of program 2).
 Floating point. Needs numpy."""
 import sys

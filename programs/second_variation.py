@@ -1,4 +1,4 @@
-"""Program 6 of 8. Formula (S4) of Lemma 5: for a surface with H = lam V and normal speed V the second derivative of
+"""Program 6 of 10. Formula (S4) of Lemma 5: for a surface with H = lam V and normal speed V the second derivative of
 area - lam * (integral of V over the enclosed set) is the integral of -V S(nu,nu) - |h|^2 V^2. The left side is computed directly from areas
 and volumes of moved surfaces. Metrics p^4 (dx^2+dy^2+dz^2) with axial symmetry and no other symmetry. Floating point. Needs numpy."""
 import sys

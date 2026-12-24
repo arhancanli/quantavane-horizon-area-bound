@@ -1,5 +1,5 @@
 Programs for "Area bounds for horizons in static and rotating spacetimes with a positive cosmological constant"
-(Arhan Canli, Quantavane), version 2.1
+(Arhan Canli, Quantavane), version 3.0
 https://github.com/arhancanli/quantavane-horizon-area-bound
 
 Python 3.9 or newer with numpy; kerr_de_sitter.py also needs mpmath (python3 -m pip install numpy mpmath). Run them inside this folder.
@@ -50,4 +50,19 @@ The pass of the lapse (new in version 2.1)
    remark. Controls: a left side larger by 1 percent; a strut of negative energy in place of the string; 0.1510 in place of 0.1513.
 
 Programs 1, 2 and 4 share no code, and programs 5 to 8 share no code with each other or with programs 1 to 4. Programs 2 to 8 and
-part C of program 1 use floating point arithmetic. They are tests and not proofs.
+part C of program 1 use floating point arithmetic, and so do programs 9 (except part E) and 10. They are tests and not proofs.
+
+The total area (new in version 3.0, Section 11)
+
+9. python3 total_area.py
+   Theorem A(a), Lemma 9, (T2) and Proposition 10 on Schwarzschild-, Reissner-Nordstrom- and Kerr-de Sitter black holes, on spherical
+   states with walls and with density of any sign between the horizons, and on de Sitter C-metrics (see program 8), where the large
+   horizon is not round and is cut into two parts. The disc estimate behind (T4) on random surfaces of revolution. Exact arithmetic:
+   the signs behind the mean over half spheres, the comparison on five intervals in the proof of Theorem A(c), the algebra of (T7).
+   Controls: walls without the null energy condition; black holes with an area that is too large; a wrong interval; the weaker constant
+   12.026 that a linear profile gives in (T6), with (S1) as it is.
+
+10. python3 small_horizons.py
+   The states of Theorem B: the piece with one black hole, the smoothing layer as a differential equation with its two parameters, the
+   signs of S and of Lap V + 3 V, and the room for the pieces in the round sphere. Controls: a wrong formula in the layer; a radius that
+   is too large.

@@ -37,3 +37,7 @@ jobs:
         run: ./run_and_check.sh python3 spherical_states.py
       - name: The pass of the lapse, with controls
         run: ./run_and_check.sh python3 lapse_pass.py
+      - name: The total area, with controls
+        run: ./run_and_check.sh python3 total_area.py
+      - name: The states with many small horizons, with controls
+        run: ./run_and_check.sh python3 small_horizons.py
