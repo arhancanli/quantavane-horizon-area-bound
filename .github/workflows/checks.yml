@@ -29,3 +29,9 @@ jobs:
         run: ./run_and_check.sh python3 families.py
       - name: Spherical slices with matter, with controls
         run: ./run_and_check.sh python3 matter_spheres.py
+      - name: The sum of the areas on known black holes, with controls
+        run: ./run_and_check.sh python3 sum_of_areas.py
+      - name: The second variation behind the concavity, with controls
+        run: ./run_and_check.sh python3 second_variation.py
+      - name: Spherical states with negative density, with controls
+        run: ./run_and_check.sh python3 spherical_states.py

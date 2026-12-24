@@ -1,4 +1,4 @@
-"""Program 3 of 4. The bounds of the paper on the known family of black holes with mass, rotation, charge and Lambda, 6000 random
+"""Program 3 of 7. The bounds of the paper on the known family of black holes with mass, rotation, charge and Lambda, 6000 random
 parameters, and the stability operator on Kerr-de Sitter horizons in closed form (a second route to the numbers of program 2).
 Floating point. Needs numpy."""
 import sys
@@ -27,7 +27,7 @@ def scan(N=6000):
     report(n>1500 and rot>300 and mb<=1 and mc<=1,'%d black holes, %d of them rotating: largest Lambda A_b/4pi %.4f, largest Lambda A_c/12pi %.4f'%(n,rot,mb,mc))
     report(charge==0,'bound with charge, static cases: %d exceptions'%charge)
     report(temp==0,'bound (7) for the quotient of the temperatures: %d exceptions'%temp)
-    report(total<=1+1e-9,'open question of Section 5: largest Lambda (A_b + A_c + sqrt(A_b A_c))/12pi = %.4f'%total)
+    report(total<=1+1e-9,'sum of the two areas (open in general, Section 9): largest Lambda (A_b + A_c + sqrt(A_b A_c))/12pi = %.4f'%total)
     report(two>0 and both==0,'compactness: %d static cases have a cosmological horizon of index >= 2; %d of them have a black hole horizon'%(two,both))
     report(wrong>0,'control: the wrong bound A_c + 3 A_b <= 12 pi/Lambda has %d exceptions'%wrong)
 def operator(a,M,r):

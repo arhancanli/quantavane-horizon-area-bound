@@ -1,11 +1,13 @@
-Programs for "An area bound for horizons in static and rotating spacetimes with a positive cosmological constant"
-(Arhan Canli, Quantavane), version 1.1
+Programs for "Area bounds for horizons in static and rotating spacetimes with a positive cosmological constant"
+(Arhan Canli, Quantavane), version 2.0
 https://github.com/arhancanli/quantavane-horizon-area-bound
 
 Python 3.9 or newer with numpy; kerr_de_sitter.py also needs mpmath (python3 -m pip install numpy mpmath). Run them inside this folder.
 The last line is RESULT ALL CHECKS PASSED, or the number of failed checks and an exit code different from zero.
 ./run_and_check.sh COMMAND runs a program and fails unless this line is in the output and no check failed.
 Each program contains controls: wrong formulas, wrong bounds or wrong parameters that it has to reject.
+
+Theorem 1 (unchanged since version 1.0)
 
 1. python3 identity.py
    Exact rational arithmetic with truncated power series: the pointwise identity (4) with the source term for u with tr P not zero,
@@ -24,4 +26,19 @@ Each program contains controls: wrong formulas, wrong bounds or wrong parameters
    Identity (3) on four spherical slices with a black hole horizon, a cosmological horizon and matter, by a Chebyshev method.
    Control: no term with S.
 
-Programs 1, 2 and 4 share no code. Programs 2 to 4 and part C of program 1 use floating point arithmetic. They are tests and not proofs.
+The sum of the areas (new in version 2.0)
+
+5. python3 sum_of_areas.py
+   The inequalities (S1), (S2) and (S5) on random Kerr-de Sitter and Reissner-Nordstrom-de Sitter black holes; equality for
+   Schwarzschild-de Sitter; the number 12.42 of Theorem 3. Controls: each inequality in a slightly stronger, wrong form.
+
+6. python3 second_variation.py
+   Formula (S4), the step that makes the profile concave, on random metrics without the symmetry of the known solutions. The second
+   variation is computed directly from areas and volumes. Control: the formula without the term |h|^2 V.
+
+7. python3 spherical_states.py
+   Identity (S6) for arbitrary functions, and Theorem 5 on random spherical states with walls and with negative density between the
+   horizons. Controls: the identity without its last term; walls that violate the null energy condition.
+
+Programs 1, 2 and 4 share no code, and programs 5, 6 and 7 share no code with each other or with programs 1 to 4. Programs 2 to 7 and
+part C of program 1 use floating point arithmetic. They are tests and not proofs.
