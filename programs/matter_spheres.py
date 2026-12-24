@@ -1,4 +1,4 @@
-"""Program 4 of 7. Identity (3) on spherical slices with matter between a black hole horizon and a cosmological horizon, Lambda = 3, for
+"""Program 4 of 8. Identity (3) on spherical slices with matter between a black hole horizon and a cosmological horizon, Lambda = 3, for
 boundary functions f_b Y_l and f_c Y_l: solves the equation of Lemma 2 by a Chebyshev method. Independent of programs 1 to 3. Needs numpy.
 Slice dr^2/F + r^2 dOmega, F = 1 - 2m(r)/r - r^2, V = exp(d0 r^2) sqrt(F), m(r) = m0 + amp r^3/(1+4r^2); d0 != 0 means pressure."""
 import sys

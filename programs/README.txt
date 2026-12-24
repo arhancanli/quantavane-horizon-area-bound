@@ -1,5 +1,5 @@
 Programs for "Area bounds for horizons in static and rotating spacetimes with a positive cosmological constant"
-(Arhan Canli, Quantavane), version 2.0
+(Arhan Canli, Quantavane), version 2.1
 https://github.com/arhancanli/quantavane-horizon-area-bound
 
 Python 3.9 or newer with numpy; kerr_de_sitter.py also needs mpmath (python3 -m pip install numpy mpmath). Run them inside this folder.
@@ -40,5 +40,14 @@ The sum of the areas (new in version 2.0)
    Identity (S6) for arbitrary functions, and Theorem 5 on random spherical states with walls and with negative density between the
    horizons. Controls: the identity without its last term; walls that violate the null energy condition.
 
-Programs 1, 2 and 4 share no code, and programs 5, 6 and 7 share no code with each other or with programs 1 to 4. Programs 2 to 7 and
+The pass of the lapse (new in version 2.1)
+
+8. python3 lapse_pass.py
+   Inequality (S7) and Corollary 8 of Section 10 for Schwarzschild-, Reissner-Nordstrom- and Kerr-de Sitter black holes, and for the
+   de Sitter C-metric: a black hole, neutral or charged, that a cosmic string holds away from the centre, with a low pass between it and
+   the large horizon. (The string is singular: these are limits of the states in the paper and not such states themselves.)
+   Equality for Schwarzschild-de Sitter. The largest value of tau, and the pass for two equal black holes in the last
+   remark. Controls: a left side larger by 1 percent; a strut of negative energy in place of the string; 0.1510 in place of 0.1513.
+
+Programs 1, 2 and 4 share no code, and programs 5 to 8 share no code with each other or with programs 1 to 4. Programs 2 to 8 and
 part C of program 1 use floating point arithmetic. They are tests and not proofs.

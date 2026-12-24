@@ -35,3 +35,5 @@ jobs:
         run: ./run_and_check.sh python3 second_variation.py
       - name: Spherical states with negative density, with controls
         run: ./run_and_check.sh python3 spherical_states.py
+      - name: The pass of the lapse, with controls
+        run: ./run_and_check.sh python3 lapse_pass.py

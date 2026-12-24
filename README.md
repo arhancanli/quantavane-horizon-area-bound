@@ -1,6 +1,6 @@
 # Area bounds for horizons in static and rotating spacetimes with a positive cosmological constant
 
-**Arhan Canli** (Quantavane). Preprint, version 2.0, 24 December 2026: [`paper/main.pdf`](paper/main.pdf). Not peer reviewed.
+**Arhan Canli** (Quantavane). Preprint, version 2.1, 24 December 2026: [`paper/main.pdf`](paper/main.pdf). Not peer reviewed.
 
 A positive cosmological constant Λ limits the size of horizons. Empty de Sitter space has one horizon, with area 12π/Λ. The paper bounds the area of each horizon and the total area of all horizons of a four-dimensional equilibrium state, if the space between the horizons is compact and smooth.
 
@@ -19,12 +19,15 @@ Now let one horizon have area A_c > 4π/Λ, and let A_b be the total area of all
 
 **Theorem 5 (spherical symmetry, new in 2.0).** A_b + A_c + √(A_b A_c) ≤ 12π/Λ in equilibrium under the null energy condition, if the density is not negative on the larger horizon. It may be negative in between.
 
+**The pass between the black holes and the large horizon (Section 10, new in 2.1).** Under the assumptions of Theorem 3, let h be the height of the lowest pass of the lapse between the other horizons and the large one: every path from one of them to the large horizon reaches a point where the lapse is at least h. Let κ_c be the surface gravity of the large horizon. Proposition 7 bounds the Komar mass of the black holes and the matter from below by A_b, A_c, κ_c and h, for any number of black holes. For Schwarzschild-de Sitter it is an equality. Corollary 8: the total area is less than 12π/Λ if h ≥ 0.1513 κ_c √(3/Λ); and A_b + A_c + √(A_b A_c) ≤ 12π/Λ if h/κ_c is at least as large as for the Schwarzschild-de Sitter solution with the same A_c. In static vacuum the second condition holds if the set where the lapse is maximal separates the large horizon from all others; we know no example of this with more than one black hole.
+
 ## Credits
 **The sum of the areas.**
 - For static vacuum, S. Borghini and L. Mazzieri ([arXiv:1711.07024](https://arxiv.org/abs/1711.07024)) have sharper bounds for single horizons, and with P. T. Chruściel ([arXiv:1909.05941](https://arxiv.org/abs/1909.05941)) their results give Theorem 4(b). Versions 1.0 and 1.1 overlooked this.
 - That an unstable horizon is larger than all the others together is Theorem C(iii) of R. R. de Farias ([arXiv:2611.32478](https://arxiv.org/abs/2611.32478)) for static electrovacuum.
 - In spherical symmetry with density that is nowhere negative, the inequality of Theorem 5 is due to R. A. Mittermeier ([Zenodo 24971805](https://doi.org/10.5281/zenodo.24971805), 8 December 2026), with an exact formula and also without equilibrium.
 - The isoperimetric problem with the lapse as weight, and the fact that its solutions do not touch the horizon, are due to S. Borghini and M. Fogagnolo ([arXiv:2307.14618](https://arxiv.org/abs/2307.14618)), for noncompact slices.
+- Section 10: for Λ = 0 such bounds of the mass are known. H. L. Bray ([arXiv:math/9911173](https://arxiv.org/abs/math/9911173)) has the total area of all horizons, for nonnegative scalar curvature. B. Harvie ([arXiv:2410.12203](https://arxiv.org/abs/2410.12203)) has each single outer-minimizing horizon of a static asymptotically flat space, under the timelike convergence condition, also in higher dimensions, by the inverse mean curvature flow. The part of Corollary 8 on static vacuum uses Theorem 1.4 of Borghini and Mazzieri for the large horizon. Our proof is a classical argument for capacities (coarea formula and an isoperimetric inequality), used with the weight of Theorem 2.
 - Theorem 4(a) uses Theorem C of L. Ambrozio ([arXiv:1503.03803](https://arxiv.org/abs/1503.03803)).
 
 **Theorem 1.** Most of the proof is known.
@@ -42,8 +45,11 @@ What the paper adds to Theorem 1, as far as our search shows, is general matter 
 
 **All horizons.** Consider all surfaces that enclose the smaller horizons together with a given integral v of the lapse, and let A(v) be the least area among them. The lapse vanishes on the horizons, so these surfaces do not touch the large horizon before the end. The null energy condition makes A(v) to the power 3/2 a concave function of v. It starts at A_b, ends at A_c, and its slope at the end is known from the geometry of the large horizon. This gives the lower bound for the difference.
 
+**The pass.** Let v be the integral of the lapse over the region around the black holes in which the lapse is below a level. The flux of the gradient of the lapse through the boundary of this region is at most 4π times the Komar mass, and the area of the boundary is at least A(v). So the lapse can rise from zero to the pass only if the mass is large enough.
+
 ## What it does not say
-- It does not prove A_b + A_c + √(A_b A_c) ≤ 12π/Λ without symmetry, except for the case in Theorem 4(b). It does not prove that the total area is at most 12π/Λ for all matter in Theorem 3.
+- It does not prove A_b + A_c + √(A_b A_c) ≤ 12π/Λ without symmetry, except for the cases in Theorem 4(b) and Corollary 8. It does not prove that the total area is at most 12π/Λ for all matter in Theorem 3; the number 12.42 is not improved in version 2.1.
+- For several small black holes near the centre of the static patch, the condition for the stronger inequality in Corollary 8 fails. We know no state for which Corollary 8 decides something that Theorems 2 to 5 leave open.
 - If no horizon is larger than 4π/Λ and there are four or more, it says nothing about the total area.
 - It says nothing about the entropy of matter. Bousso's N-bound ([arXiv:hep-th/0010252](https://arxiv.org/abs/hep-th/0010252)) concerns the total entropy that an observer can see. It was the motivation. The same paper derives from the generalized second law (D-bound, eq. (4.5)) that a system in asymptotically de Sitter space, black holes included, and the cosmological horizon together have at most the entropy of empty de Sitter space. The proofs here do not use the second law. The theorems agree with consequences of it and do not prove it.
 - Equilibrium only, and four dimensions only. Rotating states need the (t,φ) reflection symmetry. Degenerate horizons and NUT charge are excluded, and the slice has to be compact and smooth. Compactness is necessary: Schwarzschild-de Sitter space with negative mass has a larger horizon, and a naked singularity.
@@ -61,8 +67,10 @@ Details are in `programs/README.txt`. Python 3.9 or newer with numpy; the second
 | `sum_of_areas.py` | the inequalities behind Theorems 2 and 3 on random Kerr-de Sitter and Reissner-Nordström-de Sitter black holes |
 | `second_variation.py` | the step that makes the profile concave, on random metrics, from areas and volumes |
 | `spherical_states.py` | the identity behind Theorem 5, and the theorem on random states with negative density between the horizons |
+| `lapse_pass.py` | Proposition 7 and Corollary 8 on black holes with mass, charge and rotation, and on black holes that a cosmic string holds away from the centre |
 
 ## Versions
+- 2.1 (24 December 2026): Section 10 (the pass of the lapse, Proposition 7 and Corollary 8), one program, three references. The theorems, proofs and numbers of 2.0 are unchanged.
 - 2.0 (24 December 2026): the sum of the areas (Theorems 2 to 5, three new programs), and credits that were missing. Theorem 1, its proof and its number are unchanged.
 - 1.1 (24 December 2026): the work of Tian is credited. The theorem, its proof and the programs are unchanged.
 - 1.0 (24 December 2026): first version.

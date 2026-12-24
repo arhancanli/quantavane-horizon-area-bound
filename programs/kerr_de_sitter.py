@@ -1,4 +1,4 @@
-"""Program 2 of 7. Kerr-de Sitter black holes: Lemma 1 on the slices t = const, by finite differences with 40 digits, and the
+"""Program 2 of 8. Kerr-de Sitter black holes: Lemma 1 on the slices t = const, by finite differences with 40 digits, and the
 stability operator -Lap - Ric(nu,nu) on both horizons. Independent of program 1 and program 3. Needs numpy and mpmath."""
 import sys
 import numpy as np
