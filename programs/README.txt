@@ -1,5 +1,5 @@
 Programs for "An area bound for horizons in static and rotating spacetimes with a positive cosmological constant"
-(Arhan Canli, Quantavane), version 1.0
+(Arhan Canli, Quantavane), version 1.1
 https://github.com/arhancanli/quantavane-horizon-area-bound
 
 Python 3.9 or newer with numpy; kerr_de_sitter.py also needs mpmath (python3 -m pip install numpy mpmath). Run them inside this folder.

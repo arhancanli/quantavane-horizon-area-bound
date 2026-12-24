@@ -8,7 +8,7 @@
 \emergencystretch=1.5em
 \title{\vspace{-1.7cm}An area bound for horizons in static and rotating spacetimes with a positive cosmological constant}
 \author{Arhan Canli\\[2pt]\small Quantavane\\\small\texttt{arhan@quantavane.com}}
-\date{\vspace{-2mm}Preprint, version 1.0, 24 December 2026\vspace{-4mm}}
+\date{\vspace{-2mm}Preprint, version 1.1, 24 December 2026\vspace{-4mm}}
 \begin{document}
 \maketitle
 
@@ -30,7 +30,7 @@ The functions do not depend on $t$, and in the second case not on $\varphi$. Let
 \end{enumerate}
 \end{theorem}
 
-\paragraph{Credits.} Most of the proof is known. (i) The integral identity \eqref{star} below is \emph{Theorem 1.1 of Li and Xia} \cite{LX}, with $V=0$ on the boundary. (ii) The area bound for a minimal surface of index one, with charge and genus, is \emph{inequality (5) of Cruz, Lima and de Sousa} \cite{CLS}; its proof uses a trick of Hersch \cite{He}. (iii) For static electrovacuum the bound $12\pi/\Lambda$ for every horizon is \emph{Remark 7.4 of de Farias} \cite{dF} (24 November 2026), who proves much more in that case. (iv) Maeda, Koike, Narita and Ishibashi \cite{MKNI} already bounded the \emph{total} area, $A_b+A_c+\sqrt{A_bA_c}\le12\pi/\Lambda$, for one black hole in an asymptotically de Sitter spacetime, under strong assumptions: the dominant energy condition, cosmic censorship, a suitable foliation and others.
+\paragraph{Credits.} Most of the proof is known. (i) The integral identity \eqref{star} below is \emph{Theorem 1.1 of Li and Xia} \cite{LX}, with $V=0$ on the boundary. (ii) The area bound for a minimal surface of index one, with charge and genus, is \emph{inequality (5) of Cruz, Lima and de Sousa} \cite{CLS}; its proof uses a trick of Hersch \cite{He}. (iii) For static electrovacuum the bound $12\pi/\Lambda$ for every horizon is \emph{Remark 7.4 of de Farias} \cite{dF} (24 November 2026), who proves much more in that case. (iv) Maeda, Koike, Narita and Ishibashi \cite{MKNI} already bounded the \emph{total} area, $A_b+A_c+\sqrt{A_bA_c}\le12\pi/\Lambda$, for one black hole in an asymptotically de Sitter spacetime, under strong assumptions: the dominant energy condition, cosmic censorship, a suitable foliation and others. (v) For static \emph{vacuum} with axial symmetry and $M\cong S^2\times[0,1]$, that is, with two horizons, Tian \cite{Ti} (18 December 2026) classifies all solutions: only Schwarzschild--de Sitter and Nariai occur. In that case this is much stronger than Theorem~\ref{main}, which follows from it. The methods are different, and matter, rotation and other numbers of horizons are not treated there.
 
 \paragraph{What we add,} as far as our search shows, is general matter with the null energy condition, rotation (Lemma~\ref{rot}), and a proof of the topology for such matter by finite coverings (Section~\ref{proof}). A step of the same kind, a finite covering in which one horizon has several copies, is in the proof of Theorem G of de Farias \cite{dF}, for static electrovacuum with one horizon. Apart from this we have not found these points in the literature; Section~\ref{known} says where we searched and where we did not. With \cite{LX} and \cite{CLS} at hand the static part is short. The motivation was Bousso's N-bound \cite{Bo}. The theorem bounds each horizon separately and not the entropy of the whole region (Section~\ref{nbound}).
 
@@ -128,7 +128,7 @@ We have not searched for \eqref{temp} separately. For vacuum there are related i
 
 \emph{Limits.} The theorem concerns each horizon alone and not the sum, equilibrium only, and four dimensions only. If the state rotates, the $(t,\varphi)$ reflection symmetry is needed. Degenerate horizons and NUT charge are excluded. Compactness of the slice is needed. The Schwarzschild--de Sitter metric with negative mass is a vacuum solution with a single horizon, which is larger than $12\pi/\Lambda$ and can be arbitrarily large \cite{MKNI}; it has a naked singularity, and the slice is not compact. The statement on the index fails in the same way: Pinheiro \cite{Pi} shows that the cosmological horizon of the Reissner--Nordstr\"om--de Sitter metric has index at least two for some parameters. By Corollary~\ref{one} there is then no nondegenerate black hole horizon, and again the slice is not compact.
 
-\emph{The sum.} Is $A_b+A_c+\sqrt{A_bA_c}\le12\pi/\Lambda$ for one black hole in equilibrium, without the assumptions of \cite{MKNI}? Theorem~\ref{main} does not give this. For static electrovacuum de Farias \cite[Theorem C]{dF} proved that an unstable horizon is larger than all the others together; we do not have this for general matter. For Schwarzschild--de Sitter there is equality in the question above. The inequality holds, numerically, for $1793$ random black holes with mass, rotation and charge.
+\emph{The sum.} Is $A_b+A_c+\sqrt{A_bA_c}\le12\pi/\Lambda$ for one black hole in equilibrium, without the assumptions of \cite{MKNI}? Theorem~\ref{main} does not give this. For static electrovacuum de Farias \cite[Theorem C]{dF} proved that an unstable horizon is larger than all the others together; we do not have this for general matter. For Schwarzschild--de Sitter there is equality in the question above, and also for the Nariai solution. So by the theorem of Tian \cite{Ti} the answer is yes, with equality, for static vacuum with axial symmetry and $M\cong S^2\times[0,1]$. The inequality holds, numerically, for $1793$ random black holes with mass, rotation and charge.
 
 \section*{Programs}
 The folder \texttt{programs} of the repository
@@ -136,7 +136,7 @@ The folder \texttt{programs} of the repository
 contains four short programs. They test \eqref{pointwise} and Lemma~\ref{rot} in exact arithmetic on random metrics; \eqref{star} with two horizons, on a slice without spherical symmetry and on spherical slices with matter; Lemma~\ref{rot} and the index of both horizons for Kerr--de Sitter black holes, in two ways; and the bounds for the known family of black holes. Each contains controls, that is, wrong statements or wrong data that it has to reject. The proofs do not depend on the programs.
 
 \section*{Statement on the use of artificial intelligence, and status}
-AI tools were used for assistance in all parts of this work: finding and writing the proof, the programs, the literature search, the internal checks and the text. The author takes responsibility for the content. The paper has not been peer reviewed, and nobody outside the project has checked it. The proofs have not been formalized in a proof assistant.
+AI tools were used for assistance in all parts of this work: finding and writing the proof, the programs, the literature search, the internal checks and the text. The author takes responsibility for the content. The paper has not been peer reviewed, and nobody outside the project has checked it. The proofs have not been formalized in a proof assistant. Version 1.1 (24 December 2026) adds the reference \cite{Ti}; the theorem, its proof and the programs are those of version 1.0.
 
 \begin{thebibliography}{99}\small\setlength{\itemsep}{1pt}
 \bibitem{Am} L.~Ambrozio, On static three-manifolds with positive scalar curvature, J.\ Differential Geom.\ 107 (2017) 1--45, arXiv:1503.03803.
@@ -174,5 +174,6 @@ AI tools were used for assistance in all parts of this work: finding and writing
 \bibitem{Sh} Y.~Shen, A note on Fischer--Marsden's conjecture, Proc.\ Amer.\ Math.\ Soc.\ 125 (1997) 901--905.
 \bibitem{SNKM} T.~Shiromizu, K.~Nakao, H.~Kodama, K.~Maeda, Can large black holes collide in de Sitter space-time? An inflationary scenario of an inhomogeneous universe, Phys.\ Rev.\ D 47 (1993) R3099--R3102.
 \bibitem{Si} W.~Simon, Bounds on area and charge for marginally trapped surfaces with a cosmological constant, Class.\ Quant.\ Grav.\ 29 (2012) 062001, arXiv:1109.6140.
+\bibitem{Ti} B.~Tian, Uniqueness of axisymmetric static triples on $\mathbb S^2\times I$, arXiv:2612.29932 (18 December 2026).
 \end{thebibliography}
 \end{document}
